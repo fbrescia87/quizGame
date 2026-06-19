@@ -1,5 +1,4 @@
 # Quiz Camp
-
 App Flutter per giocare a quiz in LAN offline, pensata per smartphone usati in campeggio. L'app si collega al backend WebSocket presente nello zip originale tramite:
 
 ```text
